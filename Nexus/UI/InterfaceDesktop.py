@@ -1522,7 +1522,7 @@ class InterfaceDesktop(ctk.CTk):
                 self.bilingualLyrics.set(settings.get("bilingualLyrics", self.bilingualLyrics.get()))
                 self.autoTranslateID.set(settings.get("autoTranslateID", self.autoTranslateID.get()))
                 self.musicEngine.crossfadeDuration = settings.get("crossfadeDuration", self.musicEngine.crossfadeDuration)
-                self.musicEngine.wrappedBonusMinutes = settings.get("wrappedBonusMinutes", 78000)
+                self.musicEngine.wrappedBonusMinutes = settings.get("wrappedBonusMinutes", 0)
                 if hasattr(self, "sliderCrossfade"):
                     self.sliderCrossfade.set(self.musicEngine.crossfadeDuration)
                     self.lblCrossfadeVal.configure(text=f"{self.musicEngine.crossfadeDuration:.1f}s")
