@@ -6,7 +6,7 @@ import customtkinter
 # * Dapatkan path customtkinter secara dinamis
 ctk_path = os.path.dirname(customtkinter.__file__)
 
-datas = [
+raw_datas = [
     ('C:\\Users\\Pongo\\AppData\\Local\\Programs\\Python\\Python313\\tcl', 'tcl/'),
     ('Nexus/UI', 'Nexus/UI'),
     ('Nexus/Core', 'Nexus/Core'),
@@ -16,13 +16,25 @@ datas = [
     ('music', 'music/'),
     ('Lyric', 'Lyric/'),
     ('video', 'video/'),
-    ('cover_art_cache', 'cover_art_cache/'),
-    ('artist_cache.json', '.'),
-    ('nexus_settings.json', '.'),
-    ('nexus_playlist_cache.json', '.'),
-    ('nexus_play_history.json', '.'),
-    ('nexus_last_song.json', '.')
+    ('cover_art_cache', 'cover_art_cache/')
 ]
+
+optional_files = [
+    'artist_cache.json',
+    'nexus_settings.json',
+    'nexus_playlist_cache.json',
+    'nexus_play_history.json',
+    'nexus_last_song.json'
+]
+
+datas = []
+for src, dst in raw_datas:
+    if os.path.exists(src):
+        datas.append((src, dst))
+
+for f_name in optional_files:
+    if os.path.exists(f_name):
+        datas.append((f_name, '.'))
 
 binaries = [
     ('C:\\Users\\Pongo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\tcl86t.dll', '.'), 
