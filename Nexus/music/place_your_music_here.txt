@@ -1,0 +1,4 @@
+Silakan letakkan file lagu Anda (.mp3, .wav, .flac, .ogg) di folder ini agar otomatis dimuat saat Nexus dijalankan!
+Anda juga dapat meletakkan file lirik (.lrc) dengan nama yang sama untuk menampilkan lirik sinkron. Contoh:
+- song.mp3
+- song.lrc

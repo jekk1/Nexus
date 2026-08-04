@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+.idea/
+.vscode/
+build/
+dist/
+scratch/
+cover_art_cache/
+*.log
+*.tmp
+*.bak
+nul
+
+# Ignore temporary cache files
+artist_cache.json
+nexus_last_song.json
+nexus_play_history.json
+nexus_playlist_cache.json
+nexus_save_error.log
+nexus_dsp_error.log
+
+# Ignore downloaded media & lyrics contents but keep empty folders
+music/*
+!music/.gitkeep
+video/*
+!video/.gitkeep
+Lyric/*
+!Lyric/.gitkeep
+!Lyric/translate
+Lyric/translate/*
+!Lyric/translate/.gitkeep

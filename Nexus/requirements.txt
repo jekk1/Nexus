@@ -1,0 +1,14 @@
+customtkinter
+psutil
+pygame
+wmi
+pywin32
+mutagen
+win10toast
+pyinstaller
+spotdl
+keyboard
+numpy
+pyaudio
+scipy
+samplerate
