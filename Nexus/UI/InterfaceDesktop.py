@@ -935,7 +935,7 @@ class InterfaceDesktop(ctk.CTk):
             "Borealis": ("#43E97B", "#38F9D7", True),
             "Cosmic Ray": ("#F43F5E", "#8B5CF6", True)
         }
-        self.activeTheme = "Matrix"
+        self.activeTheme = "Ghost"
         
         # * Set custom calm window icon (.ico) secara native untuk Taskbar & Title bar
         try:
@@ -954,7 +954,7 @@ class InterfaceDesktop(ctk.CTk):
         self.toastY = self.winfo_screenheight() - 150
         self.toastWidth = 300
         self.toastHeight = 65
-        self.toastBorderColor = "#00E676"
+        self.toastBorderColor = "#FFFFFF"
         self.toastDuration = 3000
         self.toastCustomTitle = "Nexus Control Alert"
         self.toastCustomMsg = "Testing smooth sliding transition animation"
@@ -1536,9 +1536,9 @@ class InterfaceDesktop(ctk.CTk):
                 if customPrimary and customSecondary:
                     self.themes["Custom Theme"] = (customPrimary, customSecondary, False)
                     
-                self.activeTheme = settings.get("activeTheme", "Matrix")
+                self.activeTheme = settings.get("activeTheme", "Ghost")
                 if self.activeTheme not in self.themes:
-                    self.activeTheme = "Matrix"
+                    self.activeTheme = "Ghost"
                 self.toastBorderColor = self.themes[self.activeTheme][0]
                 self.savedFavorites = settings.get("favorites", [])
                 self._savedEqBandValues = settings.get("eqBandValues", None)
