@@ -2243,11 +2243,9 @@ class MusicEngine:
         except Exception:
             pass
 
-    # * Seed play history default
+    # * Seed play history default (disabled for clean public version)
     def seedPlayHistory(self):
-        import json
-        if len(self.playHistory) >= 10:
-            return
+        return
 
         songs = [
             ("THE CASTLE", 580), ("ACID RAIN", 280), ("LET THE WORLD BURN", 250),
